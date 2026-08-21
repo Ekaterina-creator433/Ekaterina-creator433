@@ -24,5 +24,5 @@
 
 ## Контакты
 
-- Email: [ваш email]
+- Email: ermakova@slavyanka.su
 - Telegram: [@ваш_ник]
